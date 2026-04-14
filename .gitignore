@@ -1,0 +1,11 @@
+.DS_Store
+.idea
+.projectile
+*.log
+tmp/
+.aider*
+
+result*
+
+node_modules*
+
